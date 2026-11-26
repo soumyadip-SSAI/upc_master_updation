@@ -1,0 +1,15 @@
+# Secrets: every .env is ignored except the root .env (run settings + DB keys committed EMPTY; values only on the server)
+.env
+!/.env
+
+# Run outputs (dry-run plans, backups, push results)
+output/
+
+# Local reference export of the DB table
+DB_master_upc_project.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
